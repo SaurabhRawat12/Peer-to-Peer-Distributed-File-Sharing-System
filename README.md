@@ -1,6 +1,5 @@
 # AOS - Assignment 3
 
-#### submitted by : Anurag Kacholiya (2025202025)
 
 ---
 
